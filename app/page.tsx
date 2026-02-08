@@ -1,10 +1,11 @@
 import EventCard from "@/components/EventCard";
 import ExploreBtn from "@/components/ExploreBtn";
 import { events } from '@/lib/events'
+import posthog from "posthog-js";
 
 const Page = () => {
 
-
+  posthog.capture('my_custom_event', { property: 'value' })
   return (
     <section className="scroll-smooth">
       <h1 className="text-center">Dipum Poudel<br />Whoa</h1>
@@ -19,8 +20,6 @@ const Page = () => {
         <ul className="events">
           {events.map((event) => (
             <li className="list-none" key={event.title}>
-              <EventCard title={event.title} image={event.image} location={event.location} date={event.date} time={event.time} />
-              <EventCard title={event.title} image={event.image} location={event.location} date={event.date} time={event.time} />
               <EventCard title={event.title} image={event.image} location={event.location} date={event.date} time={event.time} />
             </li>
           ))}
