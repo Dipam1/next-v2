@@ -8,7 +8,7 @@ const Page = () => {
   posthog.capture('my_custom_event', { property: 'value' })
   return (
     <section className="scroll-smooth">
-      <h1 className="text-center">Dipum Poudel<br />Whoa</h1>
+      <h1 className="text-cgt enter">Dipum Poudel<br />Whoa</h1>
       <p className="text-center mt-5">Developer and developer</p>
 
       <ExploreBtn name="Explore Events" />
